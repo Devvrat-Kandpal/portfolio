@@ -1,0 +1,94 @@
+
+Learning Outcomes
+After completing this experiment, students will be able to:
+• Design complex layouts using CSS Grid
+• Combine Grid and Flexbox effectively
+• Apply linear and radial gradients
+• Create custom animations using @keyframes
+• Use transitions and transforms
+• Build visually appealing UI components
+• Design interactive animated sections
+Problem Statement
+Upgrade your Personal Portfolio Website into a modern professional portfolio using:
+• CSS Grid for layout structure
+• Flexbox for alignment
+• CSS Gradients for background design
+• CSS Animations for interactive effects
+The website must look modern, structured, and visually engaging.
+1
+Implementation Tasks (Sequential Order)
+Part 1 – Layout using CSS Grid
+1. Overall Page Layout
+• Use display: grid for main layout
+• Implement grid-template-columns and grid-template-rows
+• Use grid-area for structured layout
+• Apply gap for spacing
+• Convert to single column layout using media queries for small screens
+2. Projects Section using Grid
+• Display project cards using Grid
+• Use repeat(), auto-fit or auto-fill, and minmax()
+• Show 3 columns on desktop
+• Show 2 columns on tablet
+• Show 1 column on mobile
+Part 2 – CSS Gradients
+3. Linear Gradient
+• Apply gradient background to header or hero section
+• Use at least two color stops
+• Control gradient direction
+4. Radial Gradient
+• Apply radial gradient to skill cards or buttons
+• Use gradient for background accents
+5. Gradient Text
+• Create gradient-colored heading text
+• Use background-clip and text-fill-color technique
+2
+Part 3 – CSS Animations
+6. Keyframe Animations
+• Create at least two animations using @keyframes
+• Use animation-duration, delay, iteration-count, and timing-function
+• Examples: fade-in, slide-in, bounce effect, typing effect
+7. Hover Animations
+• Apply transform: scale(), rotate(), translate()
+• Add box-shadow effects
+• Apply on project cards, buttons, and navigation items
+8. Animated Gradient Background
+• Create animated background using keyframes
+• Use background-size and animation properties
+Part 4 – Advanced UI Components
+9. Animated Skill Progress Bars
+• Create skill bars using div elements
+• Use width percentage
+• Animate filling effect using keyframes
+10. Image Hover Effects
+• Add zoom-in effect
+• Add overlay with project description
+• Apply fade-in overlay effect
+11. Loader Animation (Optional)
+• Create CSS loader using border animation
+• Apply spinning animation using keyframes
+3
+Part 5 – Responsive Design
+• Use at least three breakpoints: Desktop, Tablet, Mobile
+• Reorganize grid areas
+• Adjust font sizes
+• Stack navigation vertically on small screens
+Mandatory CSS Concepts Checklist
+Students must demonstrate:
+• CSS Grid (template, areas, repeat, minmax)
+• Flexbox
+• Linear Gradient
+• Radial Gradient
+• Gradient Text
+• @keyframes Animation
+• Transform and Transition
+• Animated Hover Effects
+• Responsive Media Queries
+Restrictions
+• No Bootstrap or CSS frameworks
+• No copied templates
+• No JavaScript animations
+• Must use own content
+Result
+Thus, an advanced responsive portfolio website was successfully developed using CSS
+Grid, Flexbox, gradients, and animation techniques.
+4
